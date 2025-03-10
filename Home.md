@@ -31,7 +31,3 @@ If you encounter any issues or have questions, please refer to the [User Guide](
 ## Stay Updated
 
 Stay informed about the latest updates and releases by watching this repository. We regularly update the project with new features and improvements.
-
----
-
-Feel free to customize this draft further to better suit your repository's specific details and needs!
